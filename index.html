@@ -1,122 +1,423 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Feggi Samson — Web Developer</title>
-<meta name="description" content="Portfolio of Feggi Adrian Legitimas Samson, a web developer.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
-<script>
-/* loading screen: mark page as loading; failsafe so a visitor is never stuck */
-(function(){var h=document.documentElement;h.classList.add('loading');
-setTimeout(function(){h.classList.remove('loading');h.classList.add('ready')},8000)})();
-</script>
-<noscript><style>.loader{display:none!important}html.loading,html.loading body{overflow:auto!important}html.loading .hero *{animation-play-state:running!important}</style></noscript>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+  <title>Feggi Samson — Web Developer</title>
+
+  <meta name="description" content="Portfolio of Feggi Adrian Legitimas Samson, a web developer specializing in responsive websites and web applications.">
+  <meta name="author" content="Feggi Adrian Legitimas Samson">
+  <meta name="theme-color" content="#080808">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- CSS FILE -->
+  <link rel="stylesheet" href="style.css">
+
+  <script>
+    (function () {
+      var h = document.documentElement;
+      h.classList.add('loading');
+
+      setTimeout(function () {
+        h.classList.remove('loading');
+        h.classList.add('ready');
+      }, 8000);
+    })();
+  </script>
+
+  <noscript>
+    <style>
+      .loader {
+        display: none !important;
+      }
+
+      html.loading,
+      html.loading body {
+        overflow: auto !important;
+      }
+
+      html.loading .hero * {
+        animation-play-state: running !important;
+      }
+    </style>
+  </noscript>
 </head>
+
 <body>
-<div class="loader" id="loader" role="status" aria-live="polite">
-  <div class="ld-top"><span>Welcome to my portfolio</span><span>Portfolio 2026</span></div>
-  <div class="ld-mid">
-   <img src="image/feggi.jpg" alt="Feggi Samson">
-    <div class="ld-name" aria-label="Feggi Adrian Legitimas Samson"><span class="lw" style="--i:0"><span>Feggi</span></span> <span class="lw" style="--i:1"><span>Adrian</span></span> <span class="lw" style="--i:2"><span>Legitimas</span></span> <span class="lw" style="--i:3"><span>Samson</span></span></div>
-    <div class="ld-role">Web Developer</div>
-  </div>
-  <div class="ld-foot">
-    <div class="ld-pct" id="ldpct" aria-hidden="true">0<sup>%</sup></div>
-    <div class="ld-txt" id="ldtxt">Loading portfolio</div>
-  </div>
-  <div class="ld-bar" aria-hidden="true"><i id="ldbar"></i></div>
-</div>
-<div class="prog" id="prog" aria-hidden="true"></div>
-<div class="wipe" id="wipe" aria-hidden="true">Feggi Samson</div>
-<header><div class="wrap"><nav>
-  <a class="brand" href="#top"><span class="dot">FS</span><span>Feggi Samson<small>Web Developer</small></span></a>
-  <div class="links"><a href="#about">About</a><a href="#work">Work</a><a href="#services">Services</a><a href="#contact">Contact</a><button class="tbtn" id="theme" type="button" aria-label="Toggle dark mode">Dark</button></div>
-</nav></div></header>
 
-<main id="top">
-<div class="wrap hero">
-  <span class="badge"><i></i>Open for new projects</span>
-  <h1>Building web apps that <em>work</em> beautifully.</h1>
-  <p>I’m Feggi, a web developer who turns ideas into fast, clean websites and apps for books, businesses and learning.</p>
-  <a class="btn" href="#work">See my work <span class="ar">↗</span></a><a class="btn ghost" href="#contact">Say hello</a>
-  <div class="bar" role="img" aria-label="Palette proportions: 60 percent white, 30 percent black, 10 percent red"><i></i><i></i><i></i></div>
-</div>
+  <!-- LOADING SCREEN -->
+  <div class="loader" id="loader" role="status" aria-live="polite">
 
-<div class="mq" aria-hidden="true"><div id="mqi"></div></div>
-
-<section id="about"><div class="wrap">
-  <h2>About me</h2>
-  <div class="about">
-    <div><div class="ph"><img src="image/feggi.jpg" alt="Feggi Samson"></div><ul class="facts">
-      <li><span>Name</span>Feggi Adrian Legitimas Samson</li>
-      <li><span>Role</span>Web Developer</li>
-      <li><span>Focus</span>Front-end, web apps, learning products</li>
-      <li><span>Tools</span>React, JavaScript, Tailwind, Git</li>
-    </ul></div>
-    <div>
-      <p>I’m Feggi Adrian Legitimas Samson, a web developer who cares about how things work as much as how they look. I start with the person using the product, then build fast, accessible pages and apps that help them get where they’re going without friction.</p>
-      <p>I keep my code and my interfaces simple and readable: clean structure, clear naming and a small accent color that points to the action. My work spans a digital book platform, a business website and a learning app.</p>
-      <p>When I’m not coding, I’m studying how other products solve everyday problems and learning new tools to bring to the next project.</p>
-      <div class="stats"><div><b>3</b><span>Featured projects</span></div><div><b>React</b><span>Main framework</span></div><div><b>Git</b><span>Daily workflow</span></div></div>
+    <div class="ld-top">
+      <span>Welcome to my portfolio</span>
+      <span>Portfolio 2026</span>
     </div>
+
+    <div class="ld-mid">
+      <img src="feggi.jpg" alt="Feggi Samson">
+
+      <div class="ld-name" aria-label="Feggi Adrian Legitimas Samson">
+        <span class="lw" style="--i:0"><span>Feggi</span></span>
+        <span class="lw" style="--i:1"><span>Adrian</span></span>
+        <span class="lw" style="--i:2"><span>Legitimas</span></span>
+        <span class="lw" style="--i:3"><span>Samson</span></span>
+      </div>
+
+      <div class="ld-role">Web Developer</div>
+    </div>
+
+    <div class="ld-foot">
+      <div class="ld-pct" id="ldpct" aria-hidden="true">0<sup>%</sup></div>
+      <div class="ld-txt" id="ldtxt">Loading portfolio</div>
+    </div>
+
+    <div class="ld-bar" aria-hidden="true">
+      <i id="ldbar"></i>
+    </div>
+
   </div>
-</div></section>
 
-<section id="work"><div class="wrap">
-  <h2>Selected projects</h2>
-  <div class="grid">
-    <a class="card c1" href="#sika-book"><div><div class="top">Mobile app <span class="arrow">↗</span></div><h3>Sika Book</h3><p>A reading app built to make finding, saving and finishing books simple, with fast search and a distraction-free reader.</p><div class="mk" data-m="sika"></div></div><div class="tags">React · JavaScript · Responsive</div></a>
-    <a class="card c2" href="#gatzweb"><div><div class="top">Website <span class="arrow">↗</span></div><h3>Gatzweb</h3><p>A fast, responsive business website built so first-time visitors can find what they need and get in touch.</p><div class="mk" data-m="gatz"></div></div><div class="tags">HTML · CSS · JavaScript</div></a>
-    <a class="card c3" href="#learning-app"><div><div class="top">Mobile app <span class="arrow">↗</span></div><h3>Learning App</h3><p>A learning app with bite-size lessons, progress tracking and reminders that help learners come back every day.</p><div class="mk" data-m="learn"></div></div><div class="tags">React · Tailwind CSS · Progress tracking</div></a>
-  </div>
-</div></section>
+  <div class="prog" id="prog" aria-hidden="true"></div>
+  <div class="wipe" id="wipe" aria-hidden="true">Feggi Samson</div>
 
-<section id="services"><div class="wrap">
-  <h2>What I do</h2>
-  <div class="do">
-    <div><h3>Build</h3><p>Turning designs into fast, responsive websites and apps with clean HTML, CSS and JavaScript.</p></div>
-    <div><h3>Connect</h3><p>Hooking interfaces up to data and APIs so everything works end to end.</p></div>
-    <div><h3>Ship</h3><p>Testing, fixing and deploying so the site is live, fast and easy to update.</p></div>
-  </div>
-</div></section>
+  <!-- NAVIGATION -->
+  <header>
+    <div class="wrap">
+      <nav>
 
+        <a class="brand" href="#top">
+          <span class="dot">FS</span>
+          <span>
+            Feggi Samson
+            <small>Web Developer</small>
+          </span>
+        </a>
 
+        <div class="links">
+          <a href="#about">About</a>
+          <a href="#work">Work</a>
+          <a href="#services">Services</a>
+          <a href="#contact">Contact</a>
 
+          <button class="tbtn" id="theme" type="button" aria-label="Toggle dark mode">
+            Dark
+          </button>
+        </div>
 
-<section id="contact">
-  <div class="wrap">
-    <div class="cta">
-      <h2>Have a project in mind?</h2>
-      <p>Tell me what you’re building and I’ll reply with ideas on how I can help build it.</p>
+      </nav>
+    </div>
+  </header>
 
-      <a class="btn"
-         href="https://mail.google.com/mail/?view=cm&fs=1&to=feggiadriansamson8@gmail.com"
-         target="_blank"
-         rel="noopener noreferrer">
-        Email Feggi <span class="ar">↗</span>
+  <!-- MAIN WEBSITE -->
+  <main id="top">
+
+    <!-- HERO SECTION -->
+    <div class="wrap hero">
+
+      <span class="badge">
+        <i></i>
+        Open for new projects
+      </span>
+
+      <h1>
+        Building web apps that <em>work</em> beautifully.
+      </h1>
+
+      <p>
+        I’m Feggi, a web developer who turns ideas into fast,
+        clean websites and apps for books, businesses and learning.
+      </p>
+
+      <a class="btn" href="#work">
+        See my work <span class="ar">↗</span>
       </a>
 
-      <a class="btn ghost"
-         href="https://mail.google.com/mail/?view=cm&fs=1&to=feggiadriansamson8@gmail.com&su=CV%20Request"
-         target="_blank"
-         rel="noopener noreferrer">
-        Request my CV
+      <a class="btn ghost" href="#contact">
+        Say hello
       </a>
+
+      <div class="bar" role="img" aria-label="Palette proportions: 60 percent white, 30 percent black, 10 percent red">
+        <i></i>
+        <i></i>
+        <i></i>
+      </div>
+
     </div>
-  </div>
-</section>
 
+    <div class="mq" aria-hidden="true">
+      <div id="mqi"></div>
+    </div>
 
-<main id="case" hidden></main>
+    <!-- ABOUT SECTION -->
+    <section id="about">
+      <div class="wrap">
 
-<main id="case" hidden></main>
+        <h2>About me</h2>
 
+        <div class="about">
 
-<footer><div class="wrap"><div class="bigname" id="bn" aria-hidden="true">Feggi Samson</div></div><div class="wrap"><span>© 2026 Feggi Adrian Legitimas Samson</span><span><a href="#">Behance</a><a href="#">LinkedIn</a><a href="#">Dribbble</a></span></div></footer>
+          <div>
 
-<script src="js/main.js"></script>
+            <div class="ph">
+              <img src="feggi.jpg" alt="Feggi Samson">
+            </div>
+
+            <ul class="facts">
+              <li><span>Name</span>Feggi Adrian Legitimas Samson</li>
+              <li><span>Role</span>Web Developer</li>
+              <li><span>Focus</span>Front-end, web apps, learning products</li>
+              <li><span>Tools</span>React, JavaScript, Tailwind, Git</li>
+            </ul>
+
+          </div>
+
+          <div>
+
+            <p>
+              I’m Feggi Adrian Legitimas Samson, a web developer who
+              cares about how things work as much as how they look.
+              I start with the person using the product, then build
+              fast, accessible pages and apps that help them get
+              where they’re going without friction.
+            </p>
+
+            <p>
+              I keep my code and my interfaces simple and readable:
+              clean structure, clear naming and a small accent color
+              that points to the action. My work spans a digital book
+              platform, a business website and a learning app.
+            </p>
+
+            <p>
+              When I’m not coding, I’m studying how other products
+              solve everyday problems and learning new tools to
+              bring to the next project.
+            </p>
+
+            <div class="stats">
+              <div>
+                <b>3</b>
+                <span>Featured projects</span>
+              </div>
+
+              <div>
+                <b>React</b>
+                <span>Main framework</span>
+              </div>
+
+              <div>
+                <b>Git</b>
+                <span>Daily workflow</span>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="work">
+      <div class="wrap">
+
+        <h2>Selected projects</h2>
+
+        <div class="grid">
+
+          <a class="card c1" href="#sika-book">
+
+            <div>
+              <div class="top">
+                Mobile app
+                <span class="arrow">↗</span>
+              </div>
+
+              <h3>Sika Book</h3>
+
+              <p>
+                A reading app built to make finding, saving and
+                finishing books simple, with fast search and a
+                distraction-free reader.
+              </p>
+
+              <div class="mk" data-m="sika"></div>
+            </div>
+
+            <div class="tags">
+              React · JavaScript · Responsive
+            </div>
+
+          </a>
+
+          <a class="card c2" href="#gatzweb">
+
+            <div>
+              <div class="top">
+                Website
+                <span class="arrow">↗</span>
+              </div>
+
+              <h3>Gatzweb</h3>
+
+              <p>
+                A fast, responsive business website built so
+                first-time visitors can find what they need
+                and get in touch.
+              </p>
+
+              <div class="mk" data-m="gatz"></div>
+            </div>
+
+            <div class="tags">
+              HTML · CSS · JavaScript
+            </div>
+
+          </a>
+
+          <a class="card c3" href="#learning-app">
+
+            <div>
+              <div class="top">
+                Mobile app
+                <span class="arrow">↗</span>
+              </div>
+
+              <h3>Learning App</h3>
+
+              <p>
+                A learning app with bite-size lessons, progress
+                tracking and reminders that help learners come
+                back every day.
+              </p>
+
+              <div class="mk" data-m="learn"></div>
+            </div>
+
+            <div class="tags">
+              React · Tailwind CSS · Progress tracking
+            </div>
+
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services">
+      <div class="wrap">
+
+        <h2>What I do</h2>
+
+        <div class="do">
+
+          <div>
+            <h3>Build</h3>
+            <p>
+              Turning designs into fast, responsive websites
+              and apps with clean HTML, CSS and JavaScript.
+            </p>
+          </div>
+
+          <div>
+            <h3>Connect</h3>
+            <p>
+              Hooking interfaces up to data and APIs so
+              everything works end to end.
+            </p>
+          </div>
+
+          <div>
+            <h3>Ship</h3>
+            <p>
+              Testing, fixing and deploying so the site
+              is live, fast and easy to update.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact">
+      <div class="wrap">
+
+        <div class="cta">
+
+          <h2>Have a project in mind?</h2>
+
+          <p>
+            Tell me what you’re building and I’ll reply
+            with ideas on how I can help build it.
+          </p>
+
+          <a
+            class="btn"
+            href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=feggiadriansamson8@gmail.com"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Email Feggi <span class="ar">↗</span>
+          </a>
+
+          <a
+            class="btn ghost"
+            href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=feggiadriansamson8@gmail.com&amp;su=CV%20Request"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Request my CV
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- CASE STUDY CONTAINER -->
+  <main id="case" hidden></main>
+
+  <!-- FOOTER -->
+  <footer>
+
+    <div class="wrap">
+      <div class="bigname" id="bn" aria-hidden="true">
+        Feggi Samson
+      </div>
+    </div>
+
+    <div class="wrap">
+
+      <span>
+        © 2026 Feggi Adrian Legitimas Samson
+      </span>
+
+      <span>
+        <a href="https://github.com/feggiadrian" target="_blank" rel="noopener noreferrer">
+          GitHub
+        </a>
+
+        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=feggiadriansamson8@gmail.com" target="_blank" rel="noopener noreferrer">
+          Email
+        </a>
+      </span>
+
+    </div>
+
+  </footer>
+
+  <!-- JAVASCRIPT FILE -->
+  <script src="main.js"></script>
+
 </body>
 </html>
+```

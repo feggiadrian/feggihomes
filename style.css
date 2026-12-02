@@ -1,5 +1,5 @@
 .bar i { animation: grow 1s cubic-bezier(.22, 1, .36, 1) calc(var(--d) + .7s) backwards; }
-html.loading .hero * { animation-play-state: paused; }
+html.loading .hero *{animation-play-state:paused!important}
 
 .js .rv { opacity: 0; transform: translateY(40px); transition: opacity .8s, transform .8s cubic-bezier(.22, 1, .36, 1); }
 .js .rv.in { opacity: 1; transform: none; }
